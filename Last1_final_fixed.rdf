@@ -1,0 +1,2646 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/"
+     xml:base="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/"
+     xmlns:bio="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:schema="http://schema.org/">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/individuals">
+        <owl:imports rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#supportsSpecies -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#supportsSpecies">
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Ecosystem"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+            <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isSupportedBy"/>
+            <rdfs:label>supportsSpecies</rdfs:label>
+            <rdfs:comment>Links an ecosystem to the species it supports; inverse of isSupportedBy.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+    <!-- http://schema.org/habitat -->
+
+    <owl:ObjectProperty rdf:about="http://schema.org/habitat">
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+            <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isHabitatOf"/>
+            <rdfs:label>habitat</rdfs:label>
+            <rdfs:comment>Links a taxon to its geographic habitat; inverse of isHabitatOf.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#affectedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#affectedBy">
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+            <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#threatens"/>
+            <rdfs:label>affectedBy</rdfs:label>
+            <rdfs:comment>Links a species to the threat that affects it; inverse of threatens.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#atRiskOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#atRiskOf">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isAtRiskOf"/>
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+            <rdfs:label>atRiskOf</rdfs:label>
+            <rdfs:comment>Links a species to the extinction event it is at risk of experiencing.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#classifiedAs -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#classifiedAs">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#classifies"/>
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+            <rdfs:label>classifiedAs</rdfs:label>
+            <rdfs:comment>Links a species to its taxonomic classification group.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#containsHabitat -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#containsHabitat">
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:AdministrativeArea"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+            <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isContainedInRegion"/>
+            <rdfs:label>containsHabitat</rdfs:label>
+            <rdfs:comment>Links an administrative area to a habitat it contains; inverse of isContainedInRegion.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isContainedInRegion -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isContainedInRegion">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#containsHabitat"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:AdministrativeArea"/>
+        <rdfs:comment>Inverse of bio:containsHabitat — links a habitat back to the administrative region that contains it.</rdfs:comment>
+        <rdfs:label>isContainedInRegion</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isHabitatOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isHabitatOf">
+        <owl:inverseOf rdf:resource="http://schema.org/habitat"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <rdfs:comment>Inverse of schema:habitat — links a habitat back to the species that inhabit it.</rdfs:comment>
+        <rdfs:label>isHabitatOf</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isSupportedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isSupportedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#supportsSpecies"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Ecosystem"/>
+        <rdfs:comment>Inverse of bio:supportsSpecies — links a species back to the ecosystem that supports it.</rdfs:comment>
+        <rdfs:label>isSupportedBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#leadsToExtinction -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#leadsToExtinction">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#resultsFrom"/>
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+            <rdfs:label>leadsToExtinction</rdfs:label>
+            <rdfs:comment>Links a threat or extinction event to the extinction outcome it leads to.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#protectedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#protectedBy">
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+            <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject"/>
+            <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#protects"/>
+            <rdfs:label>protectedBy</rdfs:label>
+            <rdfs:comment>Links a species to the conservation effort protecting it; inverse of protects.</rdfs:comment>
+        </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#protects -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#protects">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#protectedBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <rdfs:comment>Inverse of bio:protectedBy — links a conservation effort to the species it protects.</rdfs:comment>
+        <rdfs:label>protects</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#threatens -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#threatens">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#affectedBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <rdfs:comment>Inverse of bio:affectedBy — links a threat to the species it threatens.</rdfs:comment>
+        <rdfs:label>threatens</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isAtRiskOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#isAtRiskOf">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#atRiskOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <rdfs:label>isAtRiskOf</rdfs:label>
+        <rdfs:comment>Links an extinction event to the species that is at risk of it; inverse of atRiskOf.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#classifies -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#classifies">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#classifiedAs"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <rdfs:label>classifies</rdfs:label>
+        <rdfs:comment>Links a taxon group to the species it classifies; inverse of classifiedAs.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#resultsFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#resultsFrom">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#leadsToExtinction"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+        <rdfs:label>resultsFrom</rdfs:label>
+        <rdfs:comment>Links an extinction event back to the threat that caused it; inverse of leadsToExtinction.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#extinctionYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#extinctionYear">
+            <rdfs:domain rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+            <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            <rdfs:label>extinctionYear</rdfs:label>
+            <rdfs:comment>The year in which a species became extinct, represented as an integer.</rdfs:comment>
+        </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Biodiversity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Biodiversity">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>The variety of life on Earth encompassing species diversity, habitat diversity, and ecosystem diversity.</rdfs:comment>
+        <rdfs:label>Biodiversity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>The IUCN-based classification indicating the degree to which a species is threatened with extinction.</rdfs:comment>
+        <rdfs:label>ConservationStatus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Ecosystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Ecosystem">
+        <rdfs:comment>A biological community of organisms interacting with each other and their physical environment within a specific area.</rdfs:comment>
+        <rdfs:label>Ecosystem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#HumanInducedThreat -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#HumanInducedThreat">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#NaturalThreat"/>
+        <rdfs:comment>A threat to biodiversity caused by human activities such as deforestation, pollution, or over-exploitation.</rdfs:comment>
+        <rdfs:label>HumanInducedThreat</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#NaturalThreat -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#NaturalThreat">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+        <rdfs:comment>A threat to biodiversity arising from natural environmental processes such as climate shifts, drought, or floods.</rdfs:comment>
+        <rdfs:label>NaturalThreat</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Programs -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Programs">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject"/>
+        <rdfs:comment>Organised conservation or awareness initiatives designed to protect endangered species and restore their habitats.</rdfs:comment>
+        <rdfs:label>Programs</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ProtectedArea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ProtectedArea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:comment>A geographically defined region legally designated and managed to achieve the long-term conservation of nature.</rdfs:comment>
+        <rdfs:label>ProtectedArea</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat">
+        <rdfs:comment>Any factor — natural or human-induced — that endangers the survival of a species or the integrity of its habitat.</rdfs:comment>
+        <rdfs:label>Threat</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Wetland -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Wetland">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:comment>An area saturated with water, either permanently or seasonally, forming a critical habitat for aquatic and semi-aquatic species.</rdfs:comment>
+        <rdfs:label>Wetland</rdfs:label>
+    </owl:Class>
+    
+
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place">
+        <rdfs:label>Place</rdfs:label>
+        <rdfs:comment>A geographic location or physical environment serving as habitat; local alias for schema.org/Place.</rdfs:comment>
+    </owl:Class>
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:AdministrativeArea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:AdministrativeArea">
+        <rdfs:comment>A geopolitically defined region such as a country, province, or district used for administrative governance.</rdfs:comment>
+        <rdfs:label>AdministrativeArea</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Animal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Animal">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>A living organism belonging to the kingdom Animalia, encompassing all fauna tracked in this biodiversity ontology.</rdfs:comment>
+        <rdfs:label>Animal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Legislation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Legislation">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>A body of laws, regulations, or international agreements that govern the protection and management of wildlife.</rdfs:comment>
+        <rdfs:label>Legislation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject">
+        <rdfs:comment>A structured scientific effort aimed at studying, monitoring, or conserving biodiversity and wildlife.</rdfs:comment>
+        <rdfs:label>ResearchProject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Animal"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#affectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A cold-blooded vertebrate of the class Amphibia, capable of living both in water and on land.</rdfs:comment>
+        <rdfs:label>Amphibian</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AquaticEcosystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AquaticEcosystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Ecosystem"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem"/>
+        <rdfs:comment>An ecosystem based primarily in water bodies such as rivers, lakes, or coastal zones.</rdfs:comment>
+        <rdfs:label>AquaticEcosystem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AwarenessCampaign -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AwarenessCampaign">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Programs"/>
+        <rdfs:comment>A public outreach programme designed to raise awareness about biodiversity loss and conservation needs.</rdfs:comment>
+        <rdfs:label>AwarenessCampaign</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Animal"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#hasConservationStatus"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A warm-blooded vertebrate of the class Aves, characterised by feathers, beaked jaws, and the ability to fly.</rdfs:comment>
+        <rdfs:label>Bird</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BreedingProgram -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BreedingProgram">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Programs"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#governedBy"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A managed conservation programme aimed at reproducing endangered species in captivity to increase their population.</rdfs:comment>
+        <rdfs:label>BreedingProgram</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ClimateChange -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ClimateChange">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#NaturalThreat"/>
+        <rdfs:comment>A long-term shift in global or regional climate patterns acting as a natural threat to wildlife habitats.</rdfs:comment>
+        <rdfs:label>ClimateChange</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ConservationProject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ConservationProject">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#governedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Legislation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A targeted initiative implementing field activities to protect and restore threatened species and ecosystems.</rdfs:comment>
+        <rdfs:label>ConservationProject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:AdministrativeArea"/>
+        <rdfs:comment>A sovereign nation state representing the highest administrative area in this geographical hierarchy.</rdfs:comment>
+        <rdfs:label>Country</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#CriticallyEndangered -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#CriticallyEndangered">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus"/>
+        <rdfs:comment>A conservation status indicating a species faces an extremely high risk of extinction in the wild.</rdfs:comment>
+        <rdfs:label>CriticallyEndangered</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Deforestation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Deforestation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#HumanInducedThreat"/>
+        <rdfs:comment>The human-induced removal of forest cover, destroying wildlife habitats and reducing biodiversity.</rdfs:comment>
+        <rdfs:label>Deforestation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Desert -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Desert">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:comment>An arid landscape receiving very little precipitation, forming a specialised habitat for desert-adapted species.</rdfs:comment>
+        <rdfs:label>Desert</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Drought -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Drought">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#NaturalThreat"/>
+        <rdfs:comment>A prolonged period of abnormally low rainfall that reduces water availability, threatening wetland and aquatic species.</rdfs:comment>
+        <rdfs:label>Drought</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#EcosystemDiversity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#EcosystemDiversity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Biodiversity"/>
+        <rdfs:comment>The variety of distinct ecosystems present within a geographical region, a component of overall biodiversity.</rdfs:comment>
+        <rdfs:label>EcosystemDiversity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Endangered -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Endangered">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus"/>
+        <rdfs:comment>A conservation status indicating a species faces a very high risk of extinction in the wild.</rdfs:comment>
+        <rdfs:label>Endangered</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinct -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinct">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus"/>
+        <rdfs:comment>A conservation status indicating that no living members of a species remain anywhere on Earth.</rdfs:comment>
+        <rdfs:label>Extinct</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction">
+        <rdfs:comment>The permanent disappearance of a species from Earth, representing an irreversible loss of biodiversity.</rdfs:comment>
+        <rdfs:label>Extinction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Flood -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Flood">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#NaturalThreat"/>
+        <rdfs:comment>An overflow of water that submerges normally dry land, acting as a natural threat to riverside species.</rdfs:comment>
+        <rdfs:label>Flood</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Forest -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Forest">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:comment>A dense area dominated by trees and undergrowth, providing critical habitat for numerous species.</rdfs:comment>
+        <rdfs:label>Forest</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Grassland -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Grassland">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:comment>An open landscape dominated by grasses with few or no trees, supporting diverse ground-dwelling fauna.</rdfs:comment>
+        <rdfs:label>Grassland</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HabitatDiversity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HabitatDiversity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Biodiversity"/>
+        <rdfs:comment>The range of different habitat types found within an area, reflecting the complexity of the local environment.</rdfs:comment>
+        <rdfs:label>HabitatDiversity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Hunting -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Hunting">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#HumanInducedThreat"/>
+        <rdfs:comment>The human practice of killing or capturing wild animals, posing a major threat to many endangered species.</rdfs:comment>
+        <rdfs:label>Hunting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HuntingBan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HuntingBan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Legislation"/>
+        <rdfs:comment>A legal prohibition on hunting specific species or within specific areas, enacted to protect wildlife.</rdfs:comment>
+        <rdfs:label>HuntingBan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Lake -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Lake">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Wetland"/>
+        <rdfs:comment>A body of standing freshwater surrounded by land, providing habitat for freshwater species and migratory birds.</rdfs:comment>
+        <rdfs:label>Lake</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Animal"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#hasConservationStatus"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#hasConservationStatus"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A warm-blooded vertebrate of the class Mammalia, characterised by hair, live birth, and nursing young.</rdfs:comment>
+        <rdfs:label>Mammal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MonitoringProgram -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MonitoringProgram">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject"/>
+        <rdfs:comment>A systematic programme that tracks species populations and habitat conditions over time to inform conservation.</rdfs:comment>
+        <rdfs:label>MonitoringProgram</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mountain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mountain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Place"/>
+        <rdfs:comment>A large natural elevation of the earth&apos;s surface, providing high-altitude habitat for specialist species.</rdfs:comment>
+        <rdfs:label>Mountain</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NationalPark -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NationalPark">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ProtectedArea"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#protectsSpecies"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeSanctuary"/>
+        <rdfs:comment>A protected area designated by a national government to preserve natural landscapes and wildlife.</rdfs:comment>
+        <rdfs:label>NationalPark</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NearThreatened -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NearThreatened">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus"/>
+        <rdfs:comment>A conservation status indicating a species is close to qualifying for a threatened category in the near future.</rdfs:comment>
+        <rdfs:label>NearThreatened</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Pakistan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Pakistan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country"/>
+        <rdfs:comment>The Islamic Republic of Pakistan, the primary geographic focus of this biodiversity ontology.</rdfs:comment>
+        <rdfs:label>Pakistan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Pollution -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Pollution">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#HumanInducedThreat"/>
+        <rdfs:comment>The introduction of harmful substances into the environment by human activity, degrading water, soil, and air quality.</rdfs:comment>
+        <rdfs:label>Pollution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:AdministrativeArea"/>
+        <rdfs:comment>A major administrative subdivision of a country used to organise regional governance and conservation zones.</rdfs:comment>
+        <rdfs:label>Province</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Punjab -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Punjab">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province"/>
+        <rdfs:comment>The most populous province of Pakistan, encompassing fertile plains and important riverine habitats.</rdfs:comment>
+        <rdfs:label>Punjab</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Animal"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#affectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Threat"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A cold-blooded vertebrate of the class Reptilia, including lizards, snakes, turtles, and crocodilians.</rdfs:comment>
+        <rdfs:label>Reptile</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#River -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#River">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Wetland"/>
+        <rdfs:comment>A natural flowing watercourse providing critical freshwater habitat for aquatic species and riparian wildlife.</rdfs:comment>
+        <rdfs:label>River</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SpeciesDiversity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SpeciesDiversity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Biodiversity"/>
+        <rdfs:comment>The number and variety of species present in a given area, a key measure of biodiversity health.</rdfs:comment>
+        <rdfs:label>SpeciesDiversity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Survey -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Survey">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:ResearchProject"/>
+        <rdfs:comment>A scientific assessment of species distribution and population size conducted within a defined area and period.</rdfs:comment>
+        <rdfs:label>Survey</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#Ecosystem"/>
+        <rdfs:comment>An ecosystem based on land rather than water, encompassing forests, grasslands, deserts, and mountains.</rdfs:comment>
+        <rdfs:label>TerrestrialEcosystem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Urbanization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Urbanization">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#HumanInducedThreat"/>
+        <rdfs:comment>The expansion of cities and human infrastructure that fragments and destroys natural habitats.</rdfs:comment>
+        <rdfs:label>Urbanization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Vulnerable -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Vulnerable">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ConservationStatus"/>
+        <rdfs:comment>A conservation status indicating a species faces a high risk of extinction if the circumstances causing its decline persist.</rdfs:comment>
+        <rdfs:label>Vulnerable</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeLaw -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeLaw">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#schema:Legislation"/>
+        <rdfs:comment>A statute or regulation enacted to govern the protection, management, and sustainable use of wildlife.</rdfs:comment>
+        <rdfs:label>WildlifeLaw</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeSanctuary -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeSanctuary">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2#ProtectedArea"/>
+        <rdfs:comment>A protected area focused on the conservation of wildlife, typically with restricted human access.</rdfs:comment>
+        <rdfs:label>WildlifeSanctuary</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon">
+        <rdfs:comment>A taxonomic group of organisms sharing common characteristics, used to classify species in biological hierarchy.</rdfs:comment>
+        <rdfs:label>Taxon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_AntiPoachingCampaign -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_AntiPoachingCampaign">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AwarenessCampaign"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_MarkhoreBreeding"/>
+        <bio:annualBudget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">80000.0</bio:annualBudget>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-10T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_BiodiversityAwareness -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_BiodiversityAwareness">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AwarenessCampaign"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_RamsarConvention"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_TurtleBreeding"/>
+        <bio:annualBudget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">100000.0</bio:annualBudget>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2018-01-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SpeciesDiversity"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:effortName>Aquatic Species Diversity</bio:effortName>
+        <bio:statusName>Aquatic Biodiversity</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_EcosystemDiversityPakistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_EcosystemDiversityPakistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#EcosystemDiversity"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:effortName>Pakistan Ecosystem Diversity</bio:effortName>
+        <bio:statusName>Ecosystem Biodiversity</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_HabitatDiversityNorth -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_HabitatDiversityNorth">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HabitatDiversity"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:effortName>Northern Pakistan Habitat Diversity</bio:effortName>
+        <bio:statusName>Northern Habitat Biodiversity</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_HabitatDiversitySouth -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_HabitatDiversitySouth">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HabitatDiversity"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:effortName>Southern Pakistan Habitat Diversity</bio:effortName>
+        <bio:statusName>Southern Habitat Biodiversity</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SpeciesDiversity"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:effortName>Pakistan Species Diversity</bio:effortName>
+        <bio:statusName>Species Biodiversity</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_FalconBreeding -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_FalconBreeding">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BreedingProgram"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_CITES"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_AntiPoachingCampaign"/>
+        <bio:annualBudget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">200000.0</bio:annualBudget>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2012-09-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_IndusDolphinBreeding -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_IndusDolphinBreeding">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BreedingProgram"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_BiodiversityAwareness"/>
+        <bio:annualBudget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">300000.0</bio:annualBudget>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2005-06-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_MarkhoreBreeding -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_MarkhoreBreeding">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BreedingProgram"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_HuntingBan2001"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_AntiPoachingCampaign"/>
+        <bio:annualBudget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">250000.0</bio:annualBudget>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2008-03-15T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_SnowLeopardBreeding -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_SnowLeopardBreeding">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BreedingProgram"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_AntiPoachingCampaign"/>
+        <bio:annualBudget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">500000.0</bio:annualBudget>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2010-01-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_TurtleBreeding -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_TurtleBreeding">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BreedingProgram"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_BiodiversityAwareness"/>
+        <bio:annualBudget rdf:datatype="http://www.w3.org/2001/XMLSchema#float">150000.0</bio:annualBudget>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2015-04-20T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BengalMonitorLizard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BengalMonitorLizard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Punjab_Grassland"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Deforestation"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Squamata"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_SnakeConservation"/>
+        <schema:identifier>BML-014</schema:identifier>
+        <schema:name>Bengal Monitor Lizard</schema:name>
+        <schema:scientificName>Varanus bengalensis</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">9.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">22.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">30000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Afghanistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Afghanistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_HinduKush"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">652864.0</bio:areaSize>
+        <bio:locationName>Afghanistan</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_China -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_China">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_HinduKush"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">9596960.0</bio:areaSize>
+        <bio:locationName>China</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_India -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_India">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Punjab_Grassland"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_TharDesert"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3287263.0</bio:areaSize>
+        <bio:locationName>India</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Nepal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Nepal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_HinduKush"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">147181.0</bio:areaSize>
+        <bio:locationName>Nepal</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Pakistan"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_IndusRiver"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_TharDesert"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">881913.0</bio:areaSize>
+        <bio:locationName>Pakistan</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_BalochistanTerrestrial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_BalochistanTerrestrial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep"/>
+        <bio:climate>Semi-arid Continental</bio:climate>
+        <bio:ecosystemName>Balochistan Rocky Plateau Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_CoastalAquatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_CoastalAquatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AquaticEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:climate>Hot Arid Coastal</bio:climate>
+        <bio:ecosystemName>Makran Coastal Marine Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_HimalayanTerrestrial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_HimalayanTerrestrial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:climate>Alpine to Temperate</bio:climate>
+        <bio:ecosystemName>Himalayan-Karakoram Terrestrial Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AquaticEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:climate>Tropical to Arid</bio:climate>
+        <bio:ecosystemName>Indus River Freshwater Aquatic Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_JhelumAquatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_JhelumAquatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AquaticEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#PakistaniFrog"/>
+        <bio:climate>Temperate to Tropical</bio:climate>
+        <bio:ecosystemName>Jhelum-Chenab River Network</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_KirtharAquatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_KirtharAquatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AquaticEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:climate>Arid</bio:climate>
+        <bio:ecosystemName>Kirthar Lake Network Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_ManchharAquatic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_ManchharAquatic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AquaticEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusValleyToad"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SkitteringFrog"/>
+        <bio:climate>Tropical</bio:climate>
+        <bio:ecosystemName>Manchhar Lake Wetland Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BengalMonitorLizard"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianCobra"/>
+        <bio:climate>Arid to Semi-arid</bio:climate>
+        <bio:ecosystemName>Pakistan Plains and Desert Terrestrial Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PunjabTerrestrial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PunjabTerrestrial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BengalMonitorLizard"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianCobra"/>
+        <bio:climate>Semi-arid</bio:climate>
+        <bio:ecosystemName>Punjab Agricultural-Riparian Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_SindhTerrestrial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_SindhTerrestrial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#TerrestrialEcosystem"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusValleyToad"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:climate>Tropical</bio:climate>
+        <bio:ecosystemName>Sindh Delta Terrestrial Ecosystem</bio:ecosystemName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_FalconProtect -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_FalconProtect">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ConservationProject"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_CITES"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_FalconBreeding"/>
+        <bio:effortName>Pakistan Falcon and Raptor Protection Programme</bio:effortName>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2012-06-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_IndusForAll -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_IndusForAll">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ConservationProject"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_IndusDolphinBreeding"/>
+        <schema:url rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.iucn.org/indus</schema:url>
+        <bio:effortName>Indus For All Programme</bio:effortName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_MarkhoreConservation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_MarkhoreConservation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ConservationProject"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_HuntingBan2001"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_MarkhoreBreeding"/>
+        <bio:effortName>Markhor Conservation Initiative KPK</bio:effortName>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2008-01-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_SnakeConservation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_SnakeConservation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MonitoringProgram"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_AntiPoachingCampaign"/>
+        <bio:effortName>Reptile Survey of Punjab</bio:effortName>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-01-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ConservationProject"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_SnowLeopardBreeding"/>
+        <schema:url rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.wwfpak.org</schema:url>
+        <bio:effortName>WWF Pakistan Snow Leopard Conservation</bio:effortName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WetlandWatch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WetlandWatch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MonitoringProgram"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_RamsarConvention"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#AC_BiodiversityAwareness"/>
+        <bio:effortName>Pakistan Wetland Monitoring and Protection</bio:effortName>
+        <bio:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2015-01-01T00:00:00</bio:startDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_CheetahPakistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_CheetahPakistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting"/>
+        <bio:extinctionYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1900</bio:extinctionYear>
+        <bio:threatName>Cheetah Pakistan Extinction</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <bio:extinctionYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">0</bio:extinctionYear>
+        <bio:threatName>Habitat Loss Extinction Event</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_IndusWolf -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_IndusWolf">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:extinctionYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1970</bio:extinctionYear>
+        <bio:threatName>Indus Wolf Extinction Event</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_CheetahPakistan"/>
+        <bio:extinctionYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">0</bio:extinctionYear>
+        <bio:threatName>Over-Hunting Extinction Risk</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinction"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_IndusWolf"/>
+        <bio:extinctionYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">0</bio:extinctionYear>
+        <bio:threatName>River Degradation Extinction Risk</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_AzadKashmirForest -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_AzadKashmirForest">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Forest"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_HimalayanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_KPK"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:climate>Humid Temperate</bio:climate>
+        <bio:habitatType>Mixed Broadleaf Forest</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_BalochistanDesert -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_BalochistanDesert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Desert"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep"/>
+        <bio:climate>Semi-arid Continental</bio:climate>
+        <bio:habitatType>Rocky Desert</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_BalochistanScrub -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_BalochistanScrub">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Grassland"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep"/>
+        <bio:climate>Arid</bio:climate>
+        <bio:habitatType>Scrub Grassland</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ChenabRiver -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ChenabRiver">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#River"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:climate>Tropical</bio:climate>
+        <bio:habitatType>River</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Chitral -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Chitral">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Forest"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_HimalayanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_KPK"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:climate>Sub-Alpine</bio:climate>
+        <bio:habitatType>Alpine Forest</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_CholistanDesert -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_CholistanDesert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Desert"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:climate>Arid</bio:climate>
+        <bio:habitatType>Sandy Desert</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_HinduKush -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_HinduKush">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mountain"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_HimalayanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Gilgit"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:climate>Sub-Alpine</bio:climate>
+        <bio:habitatType>High Mountain Range</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_IndusRiver -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_IndusRiver">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#River"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:climate>Tropical to Arid</bio:climate>
+        <bio:habitatType>Major River System</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_JhelumRiver -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_JhelumRiver">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#River"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:climate>Temperate to Tropical</bio:climate>
+        <bio:habitatType>River</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_JuniperusForest -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_JuniperusForest">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Forest"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep"/>
+        <bio:climate>Arid</bio:climate>
+        <bio:habitatType>Juniper Forest</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Forest"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_HimalayanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_KPK"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:climate>Temperate</bio:climate>
+        <bio:habitatType>Coniferous Forest</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mountain"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_HimalayanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Gilgit"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:climate>Polar-Alpine</bio:climate>
+        <bio:habitatType>Alpine Mountain</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KenjharLake -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KenjharLake">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Lake"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:climate>Tropical</bio:climate>
+        <bio:habitatType>Freshwater Lake</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KirtharDesert -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KirtharDesert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Desert"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:climate>Arid</bio:climate>
+        <bio:habitatType>Scrub Desert</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KirtharGrassland -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KirtharGrassland">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Grassland"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:climate>Arid</bio:climate>
+        <bio:habitatType>Scrubland Grassland</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_MakranCoastal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_MakranCoastal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Desert"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_CoastalAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:climate>Hot Arid</bio:climate>
+        <bio:habitatType>Coastal Desert</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_MakranRange -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_MakranRange">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mountain"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_CoastalAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:climate>Arid</bio:climate>
+        <bio:habitatType>Coastal Mountain</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ManchharLake -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ManchharLake">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Lake"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusValleyToad"/>
+        <bio:climate>Tropical</bio:climate>
+        <bio:habitatType>Freshwater Lake</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_PotwarPlateau -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_PotwarPlateau">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Grassland"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BengalMonitorLizard"/>
+        <bio:climate>Semi-arid</bio:climate>
+        <bio:habitatType>Plateau Grassland</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Punjab_Grassland -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Punjab_Grassland">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Grassland"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianCobra"/>
+        <bio:climate>Semi-arid</bio:climate>
+        <bio:habitatType>Tropical Dry Grassland</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SaltRange -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SaltRange">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mountain"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BengalMonitorLizard"/>
+        <bio:climate>Semi-arid</bio:climate>
+        <bio:habitatType>Low Mountain Range</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SindhFloodplains -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SindhFloodplains">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Grassland"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_IndusAquatic"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:climate>Tropical</bio:climate>
+        <bio:habitatType>Floodplain Grassland</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SulamanForest -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SulamanForest">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Forest"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep"/>
+        <bio:climate>Semi-arid</bio:climate>
+        <bio:habitatType>Dry Subtropical Forest</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SulamanRange -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_SulamanRange">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mountain"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep"/>
+        <bio:climate>Semi-arid</bio:climate>
+        <bio:habitatType>Dry Mountain</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_TharDesert -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_TharDesert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Desert"/>
+        <schema:isPartOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ecosystem_PakistanTerrestrial"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh"/>
+        <bio:supportsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:climate>Hyper-arid</bio:climate>
+        <bio:habitatType>Hot Sandy Desert</bio:habitatType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Deforestation"/>
+        <bio:atRiskOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Carnivora"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_CriticallyEndangered"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan"/>
+        <schema:identifier>HBB-004</schema:identifier>
+        <schema:name>Himalayan Brown Bear</schema:name>
+        <schema:scientificName>Ursus arctos isabellinus</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">25.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">150</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanPitViper -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanPitViper">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_ClimateChange"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Squamata"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan"/>
+        <schema:identifier>HPV-015</schema:identifier>
+        <schema:name>Himalayan Pit Viper</schema:name>
+        <schema:scientificName>Gloydius himalayanus</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">18.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">10000</bio:populationCount>
+        <bio:populationTrend>Stable</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanSalamander -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanSalamander">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_ClimateChange"/>
+        <bio:atRiskOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Caudata"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Endangered"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan"/>
+        <schema:identifier>HS-017</schema:identifier>
+        <schema:name>Himalayan Salamander</schema:name>
+        <schema:scientificName>Tylototriton himalayanus</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">15.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanTreeFrog -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanTreeFrog">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Deforestation"/>
+        <bio:atRiskOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Anura"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Endangered"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan"/>
+        <schema:identifier>HTF-020</schema:identifier>
+        <schema:name>Himalayan Tree Frog</schema:name>
+        <schema:scientificName>Rhacophorus burmanus</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">7.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">6000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_TharDesert"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Hunting"/>
+        <bio:atRiskOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Gruiformes"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_FalconProtect"/>
+        <schema:identifier>HB-007</schema:identifier>
+        <schema:name>Houbara Bustard</schema:name>
+        <schema:scientificName>Chlamydotis macqueenii</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">7.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">30.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianCobra -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianCobra">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Punjab_Grassland"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Urbanization"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Squamata"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_SnakeConservation"/>
+        <schema:identifier>IC-012</schema:identifier>
+        <schema:name>Indian Cobra</schema:name>
+        <schema:scientificName>Naja naja</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_IndusRiver"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Pollution"/>
+        <bio:atRiskOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Testudines"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Endangered"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_IndusForAll"/>
+        <schema:identifier>IST-013</schema:identifier>
+        <schema:name>Indian Softshell Turtle</schema:name>
+        <schema:scientificName>Nilssonia gangetica</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">60.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2500</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_IndusRiver"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Pollution"/>
+        <bio:atRiskOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Cetacea"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Endangered"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_IndusForAll"/>
+        <schema:identifier>IRD-002</schema:identifier>
+        <schema:name>Indus River Dolphin</schema:name>
+        <schema:scientificName>Platanista minor</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">28.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1816</bio:populationCount>
+        <bio:populationTrend>Increasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusValleyToad -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusValleyToad">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ManchharLake"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Pollution"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Anura"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WetlandWatch"/>
+        <schema:identifier>IVT-016</schema:identifier>
+        <schema:name>Indus Valley Toad</schema:name>
+        <schema:scientificName>Bufo stomaticus</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#LaggarFalcon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#LaggarFalcon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_TharDesert"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Urbanization"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Falconiformes"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_FalconProtect"/>
+        <schema:identifier>LF-010</schema:identifier>
+        <schema:name>Laggar Falcon</schema:name>
+        <schema:scientificName>Falco jugger</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">18.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">9000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_CITES -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_CITES">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeLaw"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SakerFalcon"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <schema:dateCreated rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTimeStamp">1975-07-01T00:00:00Z</schema:dateCreated>
+        <bio:effortName>International Trade in Endangered Species</bio:effortName>
+        <bio:statusName>International Agreement</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_HuntingBan2001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_HuntingBan2001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HuntingBan"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <schema:dateCreated rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTimeStamp">2001-06-15T00:00:00Z</schema:dateCreated>
+        <bio:effortName>Pakistan Hunting Ban 2001</bio:effortName>
+        <bio:statusName>National Legislation</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_KPK_WildlifeAct2015 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_KPK_WildlifeAct2015">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeLaw"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WesternTragopan"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <schema:dateCreated rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTimeStamp">2015-03-10T00:00:00Z</schema:dateCreated>
+        <bio:effortName>KPK Wildlife Act 2015</bio:effortName>
+        <bio:statusName>Provincial Law</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeLaw"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <schema:dateCreated rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTimeStamp">1974-01-01T00:00:00Z</schema:dateCreated>
+        <bio:effortName>Pakistan Wildlife Protection Act 1974</bio:effortName>
+        <bio:statusName>National Legislation</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_RamsarConvention -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_RamsarConvention">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeLaw"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusValleyToad"/>
+        <schema:dateCreated rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTimeStamp">1975-12-21T00:00:00Z</schema:dateCreated>
+        <bio:effortName>International Wetlands Treaty</bio:effortName>
+        <bio:statusName>International Convention</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_ClimateChange"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Artiodactyla"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_MarkhoreConservation"/>
+        <schema:identifier>MPS-005</schema:identifier>
+        <schema:name>Marco Polo Sheep</schema:name>
+        <schema:scientificName>Ovis ammon polii</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">13.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20000</bio:populationCount>
+        <bio:populationTrend>Stable</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Chitral"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Hunting"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Artiodactyla"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_MarkhoreConservation"/>
+        <schema:identifier>MK-003</schema:identifier>
+        <schema:name>Markhor</schema:name>
+        <schema:scientificName>Capra falconeri</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">4.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">12.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">5900</bio:populationCount>
+        <bio:populationTrend>Increasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_IndusRiver"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Pollution"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Crocodylia"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_IndusForAll"/>
+        <schema:identifier>MC-011</schema:identifier>
+        <schema:name>Mugger Crocodile</schema:name>
+        <schema:scientificName>Crocodylus palustris</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">15.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">45.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">800</bio:populationCount>
+        <bio:populationTrend>Stable</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Chitral_Gol -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Chitral_Gol">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NationalPark"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_KPK"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WesternTragopan"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">77.5</bio:areaSize>
+        <bio:establishedYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1984</bio:establishedYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Deosai -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Deosai">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NationalPark"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Gilgit"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3278.0</bio:areaSize>
+        <bio:establishedYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1993</bio:establishedYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Hingol -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Hingol">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NationalPark"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6190.0</bio:areaSize>
+        <bio:establishedYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1988</bio:establishedYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Kirthar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NP_Kirthar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NationalPark"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusValleyToad"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3087.0</bio:areaSize>
+        <bio:establishedYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1974</bio:establishedYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#PakistaniFrog -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#PakistaniFrog">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_IndusRiver"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Drought"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Anura"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_IndusForAll"/>
+        <schema:identifier>PF-018</schema:identifier>
+        <schema:name>Pakistani Frog</schema:name>
+        <schema:scientificName>Nanorana vicina</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">12000</bio:populationCount>
+        <bio:populationTrend>Stable</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Balochistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_BalochistanDesert"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_JuniperusForest"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">347190.0</bio:areaSize>
+        <bio:locationName>Balochistan Province</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Gilgit -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Gilgit">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_HinduKush"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">72971.0</bio:areaSize>
+        <bio:locationName>Gilgit-Baltistan</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_KPK -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_KPK">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Chitral"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">74521.0</bio:areaSize>
+        <bio:locationName>Khyber Pakhtunkhwa</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Punjab"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ChenabRiver"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Punjab_Grassland"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">205344.0</bio:areaSize>
+        <bio:locationName>Punjab Province</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Sindh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ManchharLake"/>
+        <bio:containsHabitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_TharDesert"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">140914.0</bio:areaSize>
+        <bio:locationName>Sindh Province</bio:locationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SakerFalcon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SakerFalcon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Hunting"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Falconiformes"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Endangered"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_FalconProtect"/>
+        <schema:identifier>SF-006</schema:identifier>
+        <schema:name>Saker Falcon</schema:name>
+        <schema:scientificName>Falco cherrug</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">12200</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ManchharLake"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Drought"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Gruiformes"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_CriticallyEndangered"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WetlandWatch"/>
+        <schema:identifier>SC-008</schema:identifier>
+        <schema:name>Siberian Crane</schema:name>
+        <schema:scientificName>Leucogeranus leucogeranus</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">12.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">80.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3200</bio:populationCount>
+        <bio:populationTrend>Stable</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SkitteringFrog -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SkitteringFrog">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_ManchharLake"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Pollution"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Anura"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_AquaticDiversity"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WetlandWatch"/>
+        <schema:identifier>SKF-019</schema:identifier>
+        <schema:name>Skittering Frog</schema:name>
+        <schema:scientificName>Euphlyctis cyanophlyctis</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.5</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">40000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_Karakoram"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Poaching"/>
+        <bio:atRiskOf rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Carnivora"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan"/>
+        <schema:identifier>SL-001</schema:identifier>
+        <schema:name>Snow Leopard</schema:name>
+        <schema:scientificName>Panthera uncia</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">15.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">4000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_CriticallyEndangered -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_CriticallyEndangered">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#CriticallyEndangered"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:riskLevel>Extreme</bio:riskLevel>
+        <bio:statusName>Critically Endangered</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Endangered -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Endangered">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Endangered"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SakerFalcon"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:riskLevel>High</bio:riskLevel>
+        <bio:statusName>Endangered</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Extinct -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Extinct">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinct"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_CheetahPakistan"/>
+        <bio:riskLevel>Irreversible</bio:riskLevel>
+        <bio:statusName>Extinct</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_NearThreatened">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NearThreatened"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting"/>
+        <bio:riskLevel>Low</bio:riskLevel>
+        <bio:statusName>Near Threatened</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Vulnerable"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:riskLevel>Medium</bio:riskLevel>
+        <bio:statusName>Vulnerable</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Survey_IndusWildlife -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Survey_IndusWildlife">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Survey"/>
+        <bio:governedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Law_PWPA1974"/>
+        <bio:implementedThrough rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BP_TurtleBreeding"/>
+        <schema:url rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.mocc.gov.pk</schema:url>
+        <bio:effortName>Annual Indus Wildlife Population Survey</bio:effortName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Anura -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Anura">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#PakistaniFrog"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:effortName>Frogs and Toads</bio:effortName>
+        <bio:statusName>Anura</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Artiodactyla -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Artiodactyla">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting"/>
+        <bio:effortName>Even-toed Ungulates</bio:effortName>
+        <bio:statusName>Artiodactyla</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Carnivora -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Carnivora">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:effortName>Carnivores</bio:effortName>
+        <bio:statusName>Carnivora</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Caudata -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Caudata">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanSalamander"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:effortName>Salamanders</bio:effortName>
+        <bio:statusName>Caudata</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Cetacea -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Cetacea">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <bio:effortName>Whales and Dolphins</bio:effortName>
+        <bio:statusName>Cetacea</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Crocodylia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Crocodylia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <bio:effortName>Crocodilians</bio:effortName>
+        <bio:statusName>Crocodylia</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Falconiformes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Falconiformes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SakerFalcon"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting"/>
+        <bio:effortName>Falcons</bio:effortName>
+        <bio:statusName>Falconiformes</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Galliformes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Galliformes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WesternTragopan"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:effortName>Game Birds</bio:effortName>
+        <bio:statusName>Galliformes</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Gruiformes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Gruiformes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <bio:effortName>Cranes and Rails</bio:effortName>
+        <bio:statusName>Gruiformes</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Squamata -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Squamata">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianCobra"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <bio:effortName>Lizards and Snakes</bio:effortName>
+        <bio:statusName>Squamata</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Testudines -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Testudines">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#schema:Taxon"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <bio:effortName>Turtles</bio:effortName>
+        <bio:statusName>Testudines</bio:statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_ClimateChange -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_ClimateChange">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#ClimateChange"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanSalamander"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MarcoPoloSheep"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <schema:description>Rising temperatures in the Himalayas and Karakoram are melting glaciers, reducing freshwater availability and disrupting alpine habitats.</schema:description>
+        <bio:severity>High</bio:severity>
+        <bio:threatName>Glacial Retreat and Temperature Rise</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Deforestation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Deforestation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Deforestation"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanBrownBear"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HimalayanTreeFrog"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WesternTragopan"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <schema:description>Large-scale removal of forests in northern Pakistan for farmland and timber, destroying critical wildlife habitats.</schema:description>
+        <bio:severity>High</bio:severity>
+        <bio:threatName>Forest Clearing for Agriculture</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Drought -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Drought">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Drought"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#PakistaniFrog"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <schema:description>Severe seasonal droughts in Balochistan and Sindh are reducing wetland levels and threatening migratory bird stopovers.</schema:description>
+        <bio:severity>Medium</bio:severity>
+        <bio:threatName>Seasonal Drought in Balochistan</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Flood -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Flood">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Flood"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <schema:description>Intense monsoon flooding in river plains disrupts nesting sites of aquatic reptiles and riverbank-dwelling mammals.</schema:description>
+        <bio:severity>Medium</bio:severity>
+        <bio:threatName>Monsoon Flash Floods</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Hunting -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Hunting">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Hunting"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#HoubaraBustard"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Markhor"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SakerFalcon"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_OverHunting"/>
+        <schema:description>Unregulated hunting of protected species including Markhor, falcons, and bustards for trade, trophies, and traditional uses.</schema:description>
+        <bio:severity>High</bio:severity>
+        <bio:threatName>Illegal Poaching and Trophy Hunting</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Poaching -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Poaching">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Hunting"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SnowLeopard"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <schema:description>Illegal killing of snow leopards for their highly valued pelts and bones used in traditional medicine markets.</schema:description>
+        <bio:severity>Critical</bio:severity>
+        <bio:threatName>Snow Leopard Poaching for Fur Trade</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Pollution -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Pollution">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Pollution"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#MuggerCrocodile"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_RiverDegradation"/>
+        <schema:description>Discharge of industrial waste and pesticides into the Indus River and wetlands, contaminating water and killing aquatic species.</schema:description>
+        <bio:severity>Critical</bio:severity>
+        <bio:threatName>Industrial and Agricultural Pollution</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Urbanization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Urbanization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Urbanization"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianCobra"/>
+        <bio:impactsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#LaggarFalcon"/>
+        <bio:leadsToExtinction rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Ext_HabitatLoss"/>
+        <schema:description>Unplanned growth of cities and infrastructure that destroys grasslands and fragmented habitats around Lahore, Karachi, and Islamabad.</schema:description>
+        <bio:severity>Medium</bio:severity>
+        <bio:threatName>Rapid Urban Expansion</bio:threatName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WS_Chashma -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WS_Chashma">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeSanctuary"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#SiberianCrane"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">96.0</bio:areaSize>
+        <bio:establishedYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1972</bio:establishedYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WS_Taunsa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WS_Taunsa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WildlifeSanctuary"/>
+        <bio:locatedIn rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Province_Punjab"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndianSoftshellTurtle"/>
+        <bio:protectsSpecies rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#IndusRiverDolphin"/>
+        <bio:areaSize rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6067.0</bio:areaSize>
+        <bio:establishedYear rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1972</bio:establishedYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WesternTragopan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#WesternTragopan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird"/>
+        <schema:habitat rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Habitat_KaganValley"/>
+        <schema:location rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Country_Pakistan"/>
+        <bio:affectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Threat_Deforestation"/>
+        <bio:classifiedAs rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Taxon_Galliformes"/>
+        <bio:contributesTo rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#BD_SpeciesDiversityPakistan"/>
+        <bio:hasConservationStatus rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Status_Vulnerable"/>
+        <bio:protectedBy rdf:resource="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Effort_WWFPakistan"/>
+        <schema:identifier>WT-009</schema:identifier>
+        <schema:name>Western Tragopan</schema:name>
+        <schema:scientificName>Tragopan melanocephalus</schema:scientificName>
+        <bio:age rdf:datatype="http://www.w3.org/2001/XMLSchema#float">4.0</bio:age>
+        <bio:averageLifespan rdf:datatype="http://www.w3.org/2001/XMLSchema#float">15.0</bio:averageLifespan>
+        <bio:populationCount rdf:datatype="http://www.w3.org/2001/XMLSchema#int">5000</bio:populationCount>
+        <bio:populationTrend>Decreasing</bio:populationTrend>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Amphibian"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Bird"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Mammal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Reptile"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#CriticallyEndangered"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Endangered"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Extinct"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#NearThreatened"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/waleed/ontologies/2026/3/untitled-ontology-2/#Vulnerable"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
